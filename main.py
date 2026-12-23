@@ -2,8 +2,10 @@
 
 import os
 
-WORD = "Glacial"
-NOTE = "A glacier just overtook my download, waving."
+# "Glacial" was too expected; a speed so slow it needs carbon dating
+# lands faster, and the note pins the delay to a specific day.
+WORD = "Archaeological"
+NOTE = "My video call is still buffering last Tuesday."
 
 
 def main():
